@@ -2,7 +2,7 @@
 
 An open, offline-friendly study tool for the U.S. Customs Broker License Exam, built from **400 real questions** spanning the five sittings from **May 2024 through April 2026**. Every question is tagged by topic, scored only when you don't peek, and linked straight to the regulation it tests.
 
-**Live:** `https://kaizoku-ronin.github.io/cble-drilling-room/` _(goes live once you enable Pages)_
+**Live:** `https://kaizoku-ronin.github.io/cble-drilling-room/`
 
 > Independent, unofficial study aid. Not affiliated with or endorsed by U.S. Customs and Border Protection.
 
