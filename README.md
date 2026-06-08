@@ -2,7 +2,7 @@
 
 An open, offline-friendly study tool for the U.S. Customs Broker License Exam, built from **400 real questions** spanning the five sittings from **May 2024 through April 2026**. Every question is tagged by topic, scored only when you don't peek, and linked straight to the regulation it tests.
 
-**Live:** `https://kaizoku-ronin.github.io/cble-drilling-room/`
+**Live:** `https://kaizoku-ronin.github.io/CBP-Drilling-Room/`
 
 > Independent, unofficial study aid. Not affiliated with or endorsed by U.S. Customs and Border Protection.
 
@@ -42,13 +42,6 @@ Questions are tagged across ~25 categories. The largest buckets, which is where 
 | Valuation & appraisement (152) | ~7% |
 | Drawback, ACE filing, PGA, warehouse, marking, FTAs, bonds, AD/CVD, protests, and more | remainder |
 
-## Host it yourself (GitHub Pages)
-
-1. Put `index.html` at the root of a **public** repository.
-2. **Settings &rarr; Pages &rarr; Build and deployment &rarr; Source: Deploy from a branch &rarr; `main` &rarr; `/ (root)` &rarr; Save.**
-3. It builds in a minute or two and goes live at `https://<username>.github.io/<repo>/`.
-
-No build step and no install — the only external dependency is Google Fonts, loaded from a CDN.
 
 ## Content & license
 
